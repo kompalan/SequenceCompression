@@ -1,7 +1,7 @@
 # Sequence Compressor
 
 
-> Note: This is a smaller part of a larger project. See [my le-wm fork](https://github.com/kompalan/le-wm) for information on how this all fits together.
+<!-- > Note: This is a smaller part of a larger project. See [my le-wm fork](https://github.com/kompalan/le-wm) for information on how this all fits together. -->
 
 ## Brief Explanation
 
