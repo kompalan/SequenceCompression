@@ -61,5 +61,6 @@ uv run train
   <img width="2080" height="650" alt="examples_H32_L8" src="https://github.com/user-attachments/assets/77e447b4-8171-4206-a061-1761f9973a2e" />
 </figure>
 
+<img width="1245" height="482" alt="cost_trace" src="https://github.com/user-attachments/assets/ae5eca1d-d447-4d83-a496-61b1406bb561" />
 
 Early Results show that the transformer is able to reconstruct sequences, even at long time horizons spanning 32 actions. The figure above shows one such reconstruction for a 2D PushT task compared against other compression methods like PCA and DCT. Using a transformer compresses sequences well, but at the cost of smoothing the trajectory.
